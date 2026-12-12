@@ -1,0 +1,35 @@
+:root {
+  --bg-page: #f6f4ef;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efece5;
+  --bg-hover: #e7e2d8;
+
+  --text-primary: #171717;
+  --text-secondary: #525252;
+  --text-muted: #6b6b6b;
+
+  --border-subtle: #e2ddd3;
+  --border-strong: #c9c2b5;
+
+  --accent-primary: #c2410c;
+  --accent-primary-soft: #fff1eb;
+  --accent-habit: #0f766e;
+  --accent-habit-soft: #ecfdf5;
+  --accent-fun: #4338ca;
+  --accent-fun-soft: #eef2ff;
+  --accent-danger: #b91c1c;
+  --accent-danger-soft: #fef2f2;
+
+  --font-display: 'Newsreader', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* 3-size body discipline (>= 13px everywhere above the fold) */
+  --text-heading: 1.125rem; /* 18px */
+  --text-body: 0.9375rem;   /* 15px */
+  --text-sm: 0.8125rem;     /* 13px */
+
+  --radius-tile: 14px;
+  --radius-control: 9px;
+  --shadow-tile: 0 1px 2px rgba(23, 23, 23, 0.04), 0 4px 16px rgba(23, 23, 23, 0.03);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
